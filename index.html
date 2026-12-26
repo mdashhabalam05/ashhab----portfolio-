@@ -1,0 +1,239 @@
+''<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="The portfolio of Md Ashhab Alam — developer and creative technologist.">
+<title>Md Ashhab Alam — Selected Works</title>
+<style>
+:root{
+  --red:#8e171d; --red-dark:#641015; --black:#171514; --beige:#e8dcc6;
+  --cream:#f3eadb; --muted:#bcae9a; --line:rgba(232,220,198,.24);
+  --serif:Georgia,"Times New Roman",serif;
+  --sans:Arial,Helvetica,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--red);color:var(--beige);font-family:var(--sans);overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+::selection{background:var(--beige);color:var(--red)}
+.topbar{height:76px;padding:0 5vw;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:relative;z-index:5}
+.brand{font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:800}
+.brand span{display:inline-block;width:9px;height:9px;background:var(--beige);border-radius:50%;margin-right:10px}
+.nav{display:flex;gap:30px;font-size:11px;text-transform:uppercase;letter-spacing:.13em}
+.nav a{opacity:.8;transition:opacity .2s}.nav a:hover{opacity:1}
+.menu{display:none;background:none;border:0;color:var(--beige);font-size:22px}
+.hero{padding:8vw 5vw 7vw;position:relative;min-height:650px;display:flex;flex-direction:column;justify-content:center}
+.kicker,.eyebrow{font-size:10px;letter-spacing:.2em;text-transform:uppercase;font-weight:700}
+.kicker{display:flex;align-items:center;gap:12px;margin-bottom:30px}
+.kicker:before{content:"";width:34px;height:1px;background:var(--beige)}
+.hero h1{font-size:clamp(72px,13.8vw,205px);line-height:.78;letter-spacing:-.095em;margin:0;font-weight:900;text-transform:uppercase;max-width:1100px}
+.hero h1 .outline{color:transparent;-webkit-text-stroke:1.5px var(--beige)}
+.hero-bottom{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:end;margin-top:58px}
+.intro{font-family:var(--serif);font-size:clamp(19px,2vw,27px);line-height:1.25;max-width:490px}
+.intro em{color:#f5e9d5}
+.hero-meta{justify-self:end;text-align:right;font-size:10px;letter-spacing:.14em;line-height:1.9;text-transform:uppercase}
+.stamp{position:absolute;right:9%;top:17%;width:105px;height:105px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;text-align:center;font-size:9px;letter-spacing:.15em;line-height:1.5;transform:rotate(12deg)}
+.stamp b{font-family:var(--serif);font-size:26px;display:block;font-weight:400}
+.marquee{background:var(--beige);color:var(--red);padding:15px 0;overflow:hidden;white-space:nowrap;font-weight:900;font-size:12px;letter-spacing:.18em;text-transform:uppercase}
+.marquee span{display:inline-block;padding-left:30px;animation:scroll 28s linear infinite}
+@keyframes scroll{to{transform:translateX(-50%)}}
+.section{padding:105px 5vw}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:45px}
+.section-head h2{font-size:clamp(42px,7vw,94px);letter-spacing:-.075em;line-height:.86;text-transform:uppercase;margin:12px 0 0}
+.section-head p{max-width:260px;font-family:var(--serif);font-size:17px;line-height:1.35;margin:0}
+.work{background:var(--beige);color:var(--black)}
+.work .eyebrow{color:var(--red)}
+.project-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:56px 28px;align-items:start}
+.project-card:nth-child(even){margin-top:105px}
+.project-visual{aspect-ratio:1.35;position:relative;overflow:hidden;background:var(--black);display:flex;align-items:center;justify-content:center;padding:30px}
+.project-card:nth-child(3n) .project-visual{aspect-ratio:1.05}
+.visual-type{font-size:clamp(34px,6vw,82px);line-height:.82;letter-spacing:-.09em;font-weight:900;text-transform:uppercase;text-align:center;color:var(--beige);position:relative;z-index:1}
+.visual-type small{display:block;font-family:var(--serif);font-weight:400;font-style:italic;font-size:.36em;letter-spacing:0;margin-top:18px}
+.visual-orbit{position:absolute;width:58%;aspect-ratio:1;border:1px solid rgba(232,220,198,.38);border-radius:50%;transform:rotate(-28deg)}
+.visual-orbit:before,.visual-orbit:after{content:"";position:absolute;border:1px solid rgba(232,220,198,.22);border-radius:50%;inset:12% -9%;transform:rotate(55deg)}
+.visual-orbit:after{inset:25% -18%;transform:rotate(-65deg)}
+.project-card:nth-child(2) .project-visual{background:#29211d}
+.project-card:nth-child(2) .visual-type{color:#d4b99b}
+.project-card:nth-child(3) .project-visual{background:#4b1719}
+.project-card:nth-child(4) .project-visual{background:#d1c0a5}
+.project-card:nth-child(4) .visual-type{color:#171514}
+.project-card:nth-child(4) .visual-orbit{border-color:rgba(23,21,20,.3)}
+.project-info{display:flex;justify-content:space-between;gap:20px;padding-top:17px;border-top:1px solid rgba(23,21,20,.25);margin-top:15px}
+.project-info h3{font-size:25px;letter-spacing:-.05em;margin:0 0 7px}
+.project-info p{font-size:12px;line-height:1.5;color:#655b50;margin:0;max-width:370px}
+.project-index{font-family:var(--serif);font-style:italic;font-size:17px}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:13px}
+.tag{font-size:9px;text-transform:uppercase;letter-spacing:.1em;border:1px solid rgba(23,21,20,.25);border-radius:30px;padding:6px 9px}
+.project-links{display:flex;gap:15px;margin-top:14px;font-size:10px;text-transform:uppercase;letter-spacing:.1em;font-weight:700}
+.project-links a{text-decoration:underline;text-underline-offset:4px}
+.add-card{border:1px dashed rgba(23,21,20,.45);min-height:220px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;cursor:pointer;transition:background .2s}
+.add-card:hover{background:#dfd0b8}
+.add-card strong{font-family:var(--serif);font-size:54px;font-weight:400}
+.add-card span{font-size:10px;text-transform:uppercase;letter-spacing:.15em;margin-top:8px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:8vw;align-items:start}
+.about h2{font-size:clamp(45px,7vw,90px);line-height:.88;letter-spacing:-.08em;text-transform:uppercase;margin:15px 0}
+.about-copy{font-family:var(--serif);font-size:clamp(19px,2vw,25px);line-height:1.42;max-width:580px}
+.about-copy p{margin:0 0 22px}
+.skill-list{display:flex;flex-wrap:wrap;gap:9px;margin-top:28px}
+.skill-list span{border:1px solid var(--line);padding:10px 13px;border-radius:30px;font:10px var(--sans);letter-spacing:.1em;text-transform:uppercase}
+.contact{background:var(--black);padding:100px 5vw 35px}
+.contact h2{font-size:clamp(58px,11vw,150px);line-height:.8;letter-spacing:-.09em;text-transform:uppercase;margin:25px 0 45px}
+.contact h2 span{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--muted);text-transform:none}
+.contact-row{display:flex;justify-content:space-between;align-items:end;gap:25px;border-top:1px solid var(--line);padding-top:22px}
+.contact-row p{font-size:12px;line-height:1.8;color:var(--muted)}
+.contact-links{display:flex;gap:20px;flex-wrap:wrap;font-size:11px;text-transform:uppercase;letter-spacing:.12em}
+.contact-links a{text-decoration:underline;text-underline-offset:4px}
+.footer{display:flex;justify-content:space-between;padding-top:55px;color:#8e8377;font-size:9px;letter-spacing:.13em;text-transform:uppercase}
+.modal-backdrop{display:none;position:fixed;inset:0;background:rgba(0,0,0,.72);z-index:20;align-items:center;justify-content:center;padding:20px}
+.modal-backdrop.open{display:flex}
+.modal{background:var(--beige);color:var(--black);width:min(540px,100%);max-height:90vh;overflow:auto;padding:28px}
+.modal-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
+.modal h3{font-size:30px;letter-spacing:-.06em;margin:0}
+.close{border:0;background:none;font-size:25px;cursor:pointer}
+.field{display:block;margin:15px 0}
+.field label{display:block;font-size:9px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:7px;font-weight:bold}
+.field input,.field textarea,.field select{width:100%;border:1px solid #b9aa95;background:#f7f0e5;padding:12px;color:var(--black);font:13px var(--sans);border-radius:0}
+.field textarea{min-height:80px;resize:vertical}
+.form-actions{display:flex;gap:10px;margin-top:20px}
+.btn{border:1px solid var(--black);background:var(--black);color:var(--beige);padding:13px 18px;font-size:10px;text-transform:uppercase;letter-spacing:.12em;cursor:pointer}
+.btn.secondary{background:transparent;color:var(--black)}
+.admin-note{font-size:10px;color:#75695c;line-height:1.5;margin-top:12px}
+@media(max-width:700px){
+ .topbar{height:64px}.nav{display:none}.menu{display:block}
+ .hero{min-height:590px;padding-top:100px}.hero h1{font-size:clamp(66px,17vw,115px)}
+ .stamp{width:75px;height:75px;right:7%;top:7%;font-size:7px}
+ .hero-bottom{grid-template-columns:1fr;margin-top:38px}.hero-meta{justify-self:start;text-align:left}
+ .section{padding:75px 6vw}.section-head{display:block}.section-head p{margin-top:22px}
+ .project-grid{grid-template-columns:1fr;gap:42px}.project-card:nth-child(even){margin-top:0}
+ .project-visual{aspect-ratio:1.18}.project-info h3{font-size:22px}
+ .about{grid-template-columns:1fr;gap:28px}
+ .contact{padding:75px 6vw 28px}.contact-row{display:block}.contact-links{margin-top:20px}
+ .footer{gap:15px;flex-wrap:wrap}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#top"><span></span>Md Ashhab Alam</a>
+  <nav class="nav"><a href="#work">Selected work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <button class="menu" onclick="document.querySelector('.nav').style.display=document.querySelector('.nav').style.display==='flex'?'none':'flex'" aria-label="Toggle navigation">☰</button>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="stamp"><div><b>✳</b> DESIGN<br>THINK / BUILD</div></div>
+  <div class="kicker">Portfolio / 2026 — 2027</div>
+  <h1>Ideas<br><span class="outline">into</span><br>Impact.</h1>
+  <div class="hero-bottom">
+    <div class="intro">I’m <em>Md Ashhab Alam</em> — a developer exploring the space between thoughtful design, useful technology and human ideas.</div>
+    <div class="hero-meta">Developer&nbsp; · &nbsp;Creative thinker<br>Based in India<br>Open to opportunities ↗</div>
+  </div>
+</section>
+
+<div class="marquee"><span>Curiosity into craft&nbsp; ✳ &nbsp;Design with intent&nbsp; ✳ &nbsp;Build what matters&nbsp; ✳ &nbsp;Curiosity into craft&nbsp; ✳ &nbsp;Design with intent&nbsp; ✳ &nbsp;Build what matters&nbsp; ✳ &nbsp;</span></div>
+
+<section class="section work" id="work">
+  <div class="section-head">
+    <div><div class="eyebrow">01 / A few things I’ve been building</div><h2>Selected<br>work<span style="color:var(--red)">.</span></h2></div>
+    <p>A growing collection of experiments, products and ideas. Each one starts with a question.</p>
+  </div>
+  <div class="project-grid" id="projectGrid">
+    <article class="project-card">
+      <div class="project-visual"><div class="visual-orbit"></div><div class="visual-type">Bitezy<small>Scan · Order · Enjoy</small></div></div>
+      <div class="project-info"><div><h3>Bitezy</h3><p>A self-ordering experience for cafés, connecting table QR codes, customer ordering and a live order screen.</p><div class="tags"><span class="tag">Product concept</span><span class="tag">Web app</span><span class="tag">Payments</span></div></div><span class="project-index">01</span></div>
+    </article>
+    <article class="project-card">
+      <div class="project-visual"><div class="visual-orbit"></div><div class="visual-type">Care<br>in code<small>Health Monitoring</small></div></div>
+      <div class="project-info"><div><h3>Health Monitoring</h3><p>A healthcare support platform concept for patient registration, symptom assistance and appointment support.</p><div class="tags"><span class="tag">Python</span><span class="tag">Machine learning</span></div></div><span class="project-index">02</span></div>
+    </article>
+    <article class="project-card">
+      <div class="project-visual"><div class="visual-orbit"></div><div class="visual-type">Solar<br>shift<small>Efficiency experiment</small></div></div>
+      <div class="project-info"><div><h3>Solar Efficiency Project</h3><p>An exploration of ways to improve solar energy capture and panel efficiency through automation.</p><div class="tags"><span class="tag">Automation</span><span class="tag">IoT</span></div></div><span class="project-index">03</span></div>
+    </article>
+    <article class="project-card">
+      <div class="project-visual"><div class="visual-orbit"></div><div class="visual-type">Lost<br>in translation?<small>Voice language converter</small></div></div>
+      <div class="project-info"><div><h3>Voice Language Converter</h3><p>A language-focused experiment exploring voice input and conversion between languages.</p><div class="tags"><span class="tag">Python</span><span class="tag">Language tools</span></div></div><span class="project-index">04</span></div>
+    </article>
+    <button class="add-card" onclick="openModal()"><strong>+</strong><span>Add a project</span></button>
+  </div>
+</section>
+
+<section class="section about" id="about">
+  <div><div class="eyebrow">02 / A little about me</div><h2>Curious<br>by nature.<br><span style="font-family:var(--serif);font-style:italic;font-weight:400;text-transform:none">Builder</span><br>by choice.</h2></div>
+  <div class="about-copy">
+    <p>I’m a Computer Science student at Shri Shankaracharya Technical Campus, Durg. I enjoy turning ideas into practical digital experiences — from software concepts to interfaces that feel clear and considered.</p>
+    <p>I’m currently sharpening my foundations in programming, problem-solving and AI/ML while learning to build products with a strong sense of design.</p>
+    <div class="eyebrow" style="margin-top:34px">Tools & areas I’m exploring</div>
+    <div class="skill-list"><span>Python</span><span>Java</span><span>C</span><span>SQL</span><span>HTML / CSS</span><span>JavaScript</span><span>DSA</span><span>Machine learning</span><span>UI thinking</span></div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="eyebrow">03 / Have something in mind?</div>
+  <h2>Let’s make<br><span>it matter.</span></h2>
+  <div class="contact-row">
+    <p>Interested in collaborations, internships<br>and ideas worth building.</p>
+    <div class="contact-links">
+      <a href="mailto:your.email@example.com" id="emailLink">Email me ↗</a>
+      <a href="https://github.com/" target="_blank" rel="noreferrer" id="githubLink">GitHub ↗</a>
+      <a href="https://linkedin.com/" target="_blank" rel="noreferrer" id="linkedinLink">LinkedIn ↗</a>
+    </div>
+  </div>
+  <div class="footer"><span>© 2026 Md Ashhab Alam</span><span>Made with intent, not templates.</span><a href="#top">Back to top ↑</a></div>
+</section>
+</main>
+
+<div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+ <div class="modal">
+  <div class="modal-top"><h3 id="modalTitle">Add a project</h3><button class="close" onclick="closeModal()" aria-label="Close">×</button></div>
+  <form id="projectForm">
+   <label class="field"><label for="pTitle">Project name</label><input id="pTitle" required placeholder="e.g. My next big idea"></label>
+   <label class="field"><label for="pDesc">Short description</label><textarea id="pDesc" required placeholder="What does it do? What problem does it solve?"></textarea></label>
+   <label class="field"><label for="pTags">Tools / tags</label><input id="pTags" placeholder="React, Python, UI/UX"></label>
+   <label class="field"><label for="pCategory">Category</label><select id="pCategory"><option>Web development</option><option>AI / Machine learning</option><option>UI / UX design</option><option>Experiment</option><option>Other</option></select></label>
+   <label class="field"><label for="pLink">Live project URL (optional)</label><input id="pLink" type="url" placeholder="https://..."></label>
+   <label class="field"><label for="pGithub">GitHub URL (optional)</label><input id="pGithub" type="url" placeholder="https://github.com/..."></label>
+   <div class="form-actions"><button class="btn" type="submit">Save project</button><button class="btn secondary" type="button" onclick="closeModal()">Cancel</button></div>
+   <p class="admin-note">Projects you add are saved in this browser on this device. For a public multi-device admin dashboard, connect a database or CMS when deploying.</p>
+  </form>
+ </div>
+</div>
+<script>
+const modal=document.getElementById('projectModal');
+function openModal(){modal.classList.add('open');document.getElementById('pTitle').focus()}
+function closeModal(){modal.classList.remove('open')}
+modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+const storageKey='ashhab-portfolio-projects-v1';
+function safeUrl(url){try{const u=new URL(url);return ['http:','https:'].includes(u.protocol)?u.href:null}catch{return null}}
+function escapeHTML(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function renderSaved(){
+ const grid=document.getElementById('projectGrid');
+ let projects=[];try{projects=JSON.parse(localStorage.getItem(storageKey)||'[]')}catch{}
+ projects.forEach((p,i)=>{
+  const card=document.createElement('article');card.className='project-card';
+  const tags=(p.tags||'').split(',').map(t=>t.trim()).filter(Boolean).slice(0,5);
+  const links=[p.link&&safeUrl(p.link)?`<a href="${safeUrl(p.link)}" target="_blank" rel="noreferrer">Live site ↗</a>`:'',p.github&&safeUrl(p.github)?`<a href="${safeUrl(p.github)}" target="_blank" rel="noreferrer">GitHub ↗</a>`:''].join('');
+  card.innerHTML=`<div class="project-visual"><div class="visual-orbit"></div><div class="visual-type">${escapeHTML(p.title)}<small>${escapeHTML(p.category||'Selected project')}</small></div></div><div class="project-info"><div><h3>${escapeHTML(p.title)}</h3><p>${escapeHTML(p.desc)}</p><div class="tags">${tags.map(t=>`<span class="tag">${escapeHTML(t)}</span>`).join('')}</div><div class="project-links">${links}</div></div><span class="project-index">${String(i+5).padStart(2,'0')}</span></div>`;
+  grid.insertBefore(card,grid.querySelector('.add-card'));
+ });
+}
+document.getElementById('projectForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const p={title:document.getElementById('pTitle').value.trim(),desc:document.getElementById('pDesc').value.trim(),tags:document.getElementById('pTags').value,category:document.getElementById('pCategory').value,link:document.getElementById('pLink').value,github:document.getElementById('pGithub').value};
+ if(!p.title||!p.desc)return;
+ let projects=[];try{projects=JSON.parse(localStorage.getItem(storageKey)||'[]')}catch{}
+ projects.push(p);localStorage.setItem(storageKey,JSON.stringify(projects));
+ const old=document.querySelectorAll('#projectGrid .project-card:not(:nth-child(-n+4))');old.forEach(x=>x.remove());
+ renderSaved();e.target.reset();closeModal();
+});
+renderSaved();
+</script>
+</body>
+</html>'''
+
+path = Path("/mnt/data/ashhab_portfolio.html")
+path.write_text(html, encoding="utf-8")
+print(f"Created {path} ({path.stat().st_size:,} bytes)")
